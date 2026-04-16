@@ -43,7 +43,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Donate - ShriRam Navyug Trust</title>
+    <title>Donate - Sita Sarveshwari Welfare Society</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=Poppins:wght@500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
@@ -228,8 +228,8 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
                 <a href="#" class="news-text">"Help us make a difference - Donate Today!"</a>
             </div>
             <div class="header-right">
-                <a href="tel:+918564853303" class="contact-phone">
-                    <i class="fas fa-phone"></i> +91 85648 53303
+                <a href="tel:+910000000000" class="contact-phone">
+                    <i class="fas fa-phone"></i> +91 00000 00000
                 </a>
             </div>
         </div>
@@ -242,8 +242,8 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
                 <div class="logo">
                     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect fill='%231e50bb' width='120' height='120'/%3E%3Ctext x='60' y='70' font-size='50' font-weight='bold' fill='white' text-anchor='middle' dominant-baseline='middle'%3ESRT%3C/text%3E%3C/svg%3E" alt="Logo">
                     <div class="logo-text">
-                        <h1>ShriRam Navyug Trust</h1>
-                        <p>संस्कृति,शिक्षा,स्वास्थ्य और जागरूकता पर केंद्रित</p>
+                        <h1>Sita Sarveshwari Welfare Society</h1>
+                        <p>🌸जनकसुता जग जननी जानकी ❤️</p>
                     </div>
                 </div>
 
@@ -393,9 +393,9 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
                 <div class="footer-section">
                     <h4>Contact</h4>
                     <ul>
-                        <li><a href="tel:+918564853303">+91 85648 53303</a></li>
-                        <li><a href="mailto:shriramnavyugtrust@gmail.com">Email</a></li>
-                        <li>Lucknow, UP</li>
+                        <li><a href="tel:+910000000000">+91 00000 00000</a></li>
+                        <li><a href="mailto:sitasarveshwariwelfaresociety@gmail.com">Email</a></li>
+                        <li>Indore, Madhya Pradesh, India</li>
                     </ul>
                 </div>
 
@@ -410,7 +410,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             </div>
 
             <div class="footer-bottom">
-                <p>&copy; 2024 ShriRam Navyug Trust. All Rights Reserved | <a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
+                <p>&copy; 2026 Sita Sarveshwari Welfare Society. All Rights Reserved | <a href="#">Privacy Policy</a> | <a href="#">Terms & Conditions</a></p>
             </div>
         </div>
     </footer>

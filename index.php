@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ShriRam Navyug Trust - Lets Empower Society</title>
+    <title>Sita Sarveshwari Welfare Society </title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -26,7 +26,7 @@
             </div>
             <div class="header-right">
                 <a href="tel:+918564853303" class="contact-phone">
-                    <i class="fas fa-phone"></i> +91 85648 53303
+                    <i class="fas fa-phone"></i> +91 00000 00000
                 </a>
             </div>
         </div>
@@ -38,10 +38,10 @@
             <div class="header-content">
                 <div class="logo">
                     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect fill='%231e50bb' width='120' height='120'/%3E%3Ctext x='60' y='70' font-size='50' font-weight='bold' fill='white' text-anchor='middle' dominant-baseline='middle'%3ESRT%3C/text%3E%3C/svg%3E"
-                        alt="ShriRam Navyug Trust">
+                        alt="Sita Sarveshwari Welfare Society ">
                     <div class="logo-text">
-                        <h1>ShriRam Navyug Trust</h1>
-                        <p>संस्कृति,शिक्षा,स्वास्थ्य और जागरूकता पर केंद्रित</p>
+                        <h1>Sita Sarveshwari Welfare Society </h1>
+                        <p>🌸जनकसुता जग जननी जानकी ❤️</p>
                     </div>
                 </div>
 
@@ -110,7 +110,7 @@
                         <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect fill='%231e50bb' width='120' height='120'/%3E%3Ctext x='60' y='70' font-size='50' font-weight='bold' fill='white' text-anchor='middle' dominant-baseline='middle'%3ESRT%3C/text%3E%3C/svg%3E"
                             alt="Logo" class="slide-logo">
                         <h2>Welcome To</h2>
-                        <h1>Shri Ram Navyug Trust</h1>
+                        <h1>Sita Sarveshwari Welfare Society </h1>
                         <p>Together, we strive to build a society inspired by devotion, compassion, and timeless Indian
                             values. Join us in this journey of positive change.</p>
                     </div>
@@ -210,19 +210,17 @@
                         <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect fill='%231e50bb' width='120' height='120'/%3E%3Ctext x='60' y='70' font-size='50' font-weight='bold' fill='white' text-anchor='middle' dominant-baseline='middle'%3ESRT%3C/text%3E%3C/svg%3E"
                             alt="Logo">
                     </div>
-                    <h2>About ShriRam Navyug Trust</h2>
-                    <p>ShriRam Navyug Trust is a beacon of hope and transformation, inspired by the divine teachings of
+                    <h2>About Sita Sarveshwari Welfare Society</h2>
+                    <p>Sita Sarveshwari Welfare Society is a beacon of hope and transformation, inspired by the divine teachings of
                         Lord ShriRam. Our mission is to create a harmonious society where cultural values, spiritual
                         growth, and community service thrive hand-in-hand. With unwavering dedication, we strive to
                         preserve our rich heritage, uplift the underprivileged, and inspire individuals to lead lives
                         filled with compassion, purpose, and integrity.</p>
-                    <p>Through our collective efforts, we aim to bring a "Navyug" (a new era) where every individual
-                        contributes to a more vibrant, united, and prosperous society.</p>
                     <a href="#" class="btn-primary">Know More About Us</a>
                 </div>
 
                 <div class="about-goals">
-                    <h3>Goals Of ShriRam Navyug Trust</h3>
+                    <h3>Goals Of Sita Sarveshwari Welfare Society</h3>
                     <div class="goals-grid">
                         <div class="goal-item">
                             <i class="fas fa-users"></i>
@@ -257,7 +255,7 @@
     <!-- ==================== GOALS DETAILS SECTION ==================== -->
     <section class="goals-details-section">
         <div class="container">
-            <h2>Goals Of ShriRam Navyug Trust</h2>
+            <h2>Goals Of Sita Sarveshwari Welfare Society</h2>
             <p class="section-intro">Our goals are aligned with our vision of creating an equitable, just, and
                 sustainable society. We focus on areas where we can make the most significant impact.</p>
 
@@ -465,7 +463,7 @@
                 <div class="footer-logo">
                     <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Crect fill='%23ff7a00' width='120' height='120'/%3E%3Ctext x='60' y='70' font-size='50' font-weight='bold' fill='white' text-anchor='middle' dominant-baseline='middle'%3ESRT%3C/text%3E%3C/svg%3E"
                         alt="Logo">
-                    <h3>ShriRam Navyug Trust</h3>
+                    <h3>Sita Sarveshwari Welfare Society</h3>
                 </div>
 
                 <div class="footer-section">
@@ -501,9 +499,9 @@
                 <div class="footer-section">
                     <h4>Contact Details</h4>
                     <ul>
-                        <li><a href="tel:+918564853303">+91 85648 53303</a></li>
-                        <li><a href="mailto:shriramnavyugtrust@gmail.com">shriramnavyugtrust@gmail.com</a></li>
-                        <li>Ekta Nagar PGI Lucknow</li>
+                        <li><a href="tel:+9100000000">+91 00000 00000</a></li>
+                        <li><a href="mailto:sitasarveshwariwelfaresociety@gmail.com">sitasarveshwariwelfaresociety@gmail.com</a></li>
+                        <li>Indore</li>
                     </ul>
                 </div>
 
@@ -518,7 +516,7 @@
             </div>
 
             <div class="footer-bottom">
-                <p>&copy; 2024 ShriRam Navyug Trust. All Rights Reserved | <a href="#">Privacy Policy</a> | <a
+                <p>&copy; 2026 Sita Sarveshwari Welfare Society. All Rights Reserved | <a href="#">Privacy Policy</a> | <a
                         href="#">Terms & Conditions</a> | <a href="#">Refund & Return Policy</a></p>
                 <p>Designed and Developed by <a href="https://www.bizfy.in/">Bizfy Solution LLP</a></p>
             </div>
